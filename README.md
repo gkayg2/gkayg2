@@ -20,7 +20,7 @@
 
 A small SIEM-style detection engine in Python with 14 detection rules mapped to MITRE ATT&CK, an attack simulator and an HTML report.
 
-### Help Desk + Identity Lab
+### [Help Desk + Identity Lab](https://github.com/gkayg2/helpdesk-identity-lab)
 
 A practice IT help desk on an Active Directory home lab, with PowerShell account scripts, worked support tickets and a rogue admin investigation using MiniSOC.
 

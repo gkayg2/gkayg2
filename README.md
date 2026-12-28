@@ -14,11 +14,15 @@
 
 <br>
 
-# 🛡️ Featured Project
+# 🛡️ Featured Projects
 
 ### [MiniSOC](https://github.com/gkayg2/minisoc)
 
 A small SIEM-style detection engine in Python with 14 detection rules mapped to MITRE ATT&CK, an attack simulator and an HTML report.
+
+### Help Desk + Identity Lab
+
+A practice IT help desk on an Active Directory home lab, with PowerShell account scripts, worked support tickets and a rogue admin investigation using MiniSOC.
 
 <br>
 
@@ -42,7 +46,7 @@ A small SIEM-style detection engine in Python with 14 detection rules mapped to 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-005A9E?style=for-the-badge)
 ![Account Management](https://img.shields.io/badge/Account_Management-1679A7?style=for-the-badge)
 ![Shared Folder Permissions](https://img.shields.io/badge/Shared_Folder_Permissions-0E83CD?style=for-the-badge)
-![DNS Troubleshooting](https://img.shields.io/badge/DNS_Troubleshooting-0086F7?style=for-the-badge)
+![Ticket Documentation](https://img.shields.io/badge/Ticket_Documentation-0086F7?style=for-the-badge)
 
 <br>
 

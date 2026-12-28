@@ -36,6 +36,16 @@ A small SIEM-style detection engine in Python with 14 detection rules mapped to 
 
 <br>
 
+### IT Support
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
+![Windows Server](https://img.shields.io/badge/Windows_Server-005A9E?style=for-the-badge)
+![Account Management](https://img.shields.io/badge/Account_Management-1679A7?style=for-the-badge)
+![Shared Folder Permissions](https://img.shields.io/badge/Shared_Folder_Permissions-0E83CD?style=for-the-badge)
+![DNS Troubleshooting](https://img.shields.io/badge/DNS_Troubleshooting-0086F7?style=for-the-badge)
+
+<br>
+
 ### Also Learning
 
 ![Linux, Kali Linux](https://skillicons.dev/icons?i=linux,kali)
